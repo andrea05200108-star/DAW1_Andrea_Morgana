@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: auto;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+#Cabezera {
+    height: 150px;
+    border: 3px black solid;
+}
+
+nav {
+    border-right: 3px black solid;
+    display: table-cell;
+    vertical-align: top;
+    width: 30%;
+    height: 162vh;
+    padding-left: 10px;
+    background-color: #0d47a1;
+}
+
+nav .a1 {
+    color: #ffffff;
+}
+
+nav .a1:hover {
+    color: #80e5ff;
+}
+
+nav ul {
+    color: #80e5ff;
+}
+
+main {
+    display: table-cell;
+    vertical-align: top;
+    width: 70%;
+    padding: 5px;
+    background-color: #f0f4f8;
+}
+
+ footer {
+     clear: both;
+     height: 150px;
+     width: 99vw;
+     border: 3px black solid;
+ }
+
+ .sec1 {
+     clear: both;
+     height: auto;
+     display: flow-root;
+     margin-bottom: 30px;
+     position: relative;
+ }
+
+ p {
+     font-family: Arial, Helvetica, sans-serif;
+     font-weight: 500;
+     font-style: normal;
+     font-size: 18px;
+     color: black;
+ }
+
+.a1 {
+    font-size: 27px;
+}
+#img5 {
+    position: relative;
+    float: left;
+    height: 144.49px;
+    width: 25%;
+}
+
+#img7 {
+    float: left;
+    height: 144.49px;
+    width: 50%;
+    padding-bottom: 20px;
+}
+
+#img6 {
+    float: left;
+    height: 144.49px;
+    width: 25%;
+}

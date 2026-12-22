@@ -1,0 +1,222 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: auto;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+#Cabezera {
+    height: 150px;
+    border: 3px black solid;
+}
+
+nav {
+    border-right: 3px black solid;
+    display: table-cell;
+    vertical-align: top;
+    width: 30%;
+    height: 162vh;
+    padding-left: 10px;
+    background-color: #0d47a1;
+}
+
+nav .a1 {
+    color: #ffffff;
+}
+
+nav .a1:hover {
+    color: #80e5ff;
+}
+
+nav ul {
+    color: #80e5ff;
+}
+
+nav ul > li {
+    color: green;
+}
+
+nav ul > li:hover {
+    color: red;
+    font-weight: bold;
+    transform: translateX(5px);
+}
+
+h1 + p {
+    font-weight: bold;
+}
+
+h1 ~ p {
+    color: red;
+}
+
+span {
+    color: red;
+}
+
+main {
+    display: table-cell;
+    vertical-align: top;
+    width: 70%;
+    padding: 5px;
+    background-color: #f0f4f8;
+}
+
+footer {
+    clear: both;
+    height: 150px;
+    border-top: 3px black solid;
+}
+
+.sec1 {
+    clear: both;
+    height: auto;
+}
+
+#img1 {
+    float: left;
+    margin: 0 5px;
+    height: 200px;
+    width: 200px;
+    border: 2px black solid;
+}
+
+#img2 {
+    float: right;
+    margin: 0 5px;
+    height: 200px;
+    width: 200px;
+    border: 2px black solid;
+}
+
+#img3 {
+    float: left;
+    margin: 0 5px;
+    height: 200px;
+    width: 200px;
+    border: 2px black solid;
+}
+
+#img4 {
+    float: right;
+    margin: 0 5px;
+    height: 200px;
+    width: 200px;
+    border: 2px black solid;
+}
+
+#img5 {
+    position: relative;
+    float: left;
+    height: 144.49px;
+    width: 25%;
+}
+
+#img7 {
+    float: left;
+    height: 144.49px;
+    width: 50%;
+    padding-bottom: 20px;
+}
+
+#img6 {
+    float: left;
+    height: 144.49px;
+    width: 25%;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: black;
+    font-size: 18px;
+}
+
+strong {
+    font-size: 19px;
+}
+
+#p2 {
+    text-align: right;
+}
+
+#p4 {
+    text-align: right;
+}
+
+#if1 {
+    margin-left: 28%;
+    width: 600px;
+    height: 350px;
+    border-radius: 5px;
+}
+
+.a1 {
+    font-size: 27px;
+}
+
+a:hover {
+    color: green;
+}
+
+footer a:first-child:hover {
+    color: yellow;
+}
+
+footer a:first-child:active {
+    color: purple;
+}
+
+.privado {
+    color: gray;
+}
+
+.privado:hover {
+    color: yellow;
+}
+
+input:disabled {
+    border: 1px solid red;
+}
+
+input:enabled {
+    border: 1px solid blue;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    height: 100%;
+}
+
+td {
+    width: 33.3%;
+}
+
+#td1 {
+    border-right: 2px black solid;
+    border-left: 2px black solid;
+}
+
+.centrar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+#div1 {
+    text-align: center;
+}
+
+div span {
+    border: 1px solid black;
+}
