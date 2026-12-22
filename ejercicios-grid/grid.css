@@ -1,0 +1,172 @@
+body {
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+}
+.contenedor{
+    display: grid;
+    width: 95%;
+    height: 300px;
+    border: 2px black solid;
+}
+.contenedor div{
+    display: flex;
+    border: 2px black solid;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+.row-gap {
+    grid-row-gap: 25px;
+}
+.col-gap {
+    grid-column-gap: 25px;
+}
+.normal-espacio{
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+.gridarea {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+}
+.gridarea1 {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+.gridarea2{
+    grid-template-columns: repeat(4, 25%);
+    grid-template-rows: 70px 120px 1fr 1fr 1fr;
+}
+.justify-start{
+    justify-content: start;
+}
+.justify-center{
+    justify-content: center;
+}
+.justify-space-around{
+    justify-content: space-around;
+}
+.justify-space-evenly{
+    justify-content: space-evenly;
+}
+.justify-end{
+    justify-content: end;
+}
+.justify-strech{
+    justify-content: stretch;
+}
+.justify-space-between{
+    justify-content: space-between;
+}
+.align-start{
+    align-content: start;
+}
+.align-center{
+    align-content: center;
+}
+.align-space-around{
+    align-content: space-around;
+}
+.align-space-evenly{
+    align-content: space-evenly;
+}
+.align-end{
+    align-content: end;
+}
+.align-strech{
+    align-content: stretch;
+}
+.align-space-between{
+    align-content: space-between;
+}
+.justify-items-start{
+    justify-items: start;
+}
+.justify-items-center{
+    justify-items: center;
+}
+.justify-items-end{
+    justify-items: end;
+}
+.justify-items-stretch{
+    justify-items: stretch;
+}
+.justify-items-start div,.justify-items-center div,.justify-items-end div,.justify-items-stretch div{
+    width: auto;
+}
+.align-items-start{
+    align-items: start;
+}
+.align-items-center{
+    align-items: center;
+}
+.align-items-end{
+    align-items: end;
+}
+.align-items-stretch{
+    align-items: stretch;
+}
+.align-items-stretch div{
+    width: auto;
+}
+.align-items-start div{
+    width: 99%;
+    gap: 5px;
+    height: 50%;
+}
+.align-items-center div{
+    width: 99%;
+    height: 50%;
+}
+.align-items-end div{
+    width: 99%;
+    height: 50%;
+}
+
+.cuadrados {
+    display: grid;
+    width: 400px;
+    height: 400px;
+    background-color: blue;
+    border: 2px solid black;
+    justify-items: center;
+    align-items: center;
+    margin: auto;
+}
+
+.cuadrados div {
+    display: grid;
+    width: 80%;
+    height: 80%;
+    border: 2px solid black;
+    justify-items: center;
+    align-items: center;
+}
+
+.amarillo {
+    background-color: yellow;
+}
+
+.gris {
+    background-color: gray;
+}
+
+.verde {
+    background-color: lightgreen;
+}
+
+.naranja {
+    background-color: chocolate;
+}
+
+.gridarea3{
+    grid-template-columns: 10% 15% 20% 39.1%;
+    grid-template-rows: 70px 150px 70px 150px;
+}
+.row-gap1 {
+    grid-row-gap: 20px;
+}
+.col-gap1 {
+    grid-column-gap: 50px;
+}

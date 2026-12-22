@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mi proyecto grid</title>
+        <link rel="stylesheet" href="grid.css">
+    </head>
+    <body>
+        <h2>1</h2>
+        <div class="contenedor gridarea1" style="height: 300px;">
+            <div style="grid-column: 1/3;">1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div style="grid-column: 3/5;">6</div>
+            <div style="grid-column: 1/3;">7</div>
+            <div>8</div>
+            <div>9</div>
+        </div>
+        <h2>2</h2>
+        <div class="contenedor gridarea1" style="height: 300px;">
+            <div style="grid-area: 1/1/4/2;">1</div>
+            <div>2</div>
+            <div style="grid-area: 1/3/3/4;">3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div style="grid-area: 2/4/4/5;">8</div>
+        </div>
+        <h2>3</h2>
+        <div class="contenedor gridarea1" style="height: 300px;">
+            <div style="grid-area: 1/1/3/3;">1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div style="grid-area: 1/4/4/5;">7</div>
+        </div>
+        <h2>4</h2>
+        <div class="contenedor gridarea2" style="height: 500px;">
+            <div>DAW1 2026:</div>
+            <div style="grid-area: 1/2/3/4;">2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div style="grid-area: 3/1/5/3;">6</div>
+            <div style="grid-area: 3/3/6/5;">7</div>
+            <div>8</div>
+            <div>9</div>
+        </div>
+        <br>
+        <br>
+        <br>
+        <h2>contenedor normal</h2>
+        <div class="contenedor normal-espacio">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+        </div>
+        <br>
+        <h2>row-gap</h2>
+        <div class="contenedor row-gap normal-espacio">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+        </div>
+        <br>
+        <h2>col-gap</h2>
+        <div class="contenedor col-gap normal-espacio">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+        </div>
+        <br>
+        <h2>col-gap y row-gap</h2>
+        <div class="contenedor col-gap row-gap normal-espacio">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+        </div>
+        <br>
+        <h2>template-grid y template-row</h2>
+        <div class="contenedor col-gap row-gap" style="grid-template-columns: 300px 1fr 2fr; grid-template-rows: auto 150px auto;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+        </div>
+        <br>
+        <h2>grid-col</h2>
+        <div class="contenedor col-gap row-gap" style="grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr;">
+            <div style="grid-column: 1/3;">1</div>
+            <div>2</div>
+            <div>3</div>
+        </div>
+        <br>
+        <h2>grid-row</h2>
+        <div class="contenedor col-gap row-gap" style="grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr;">
+            <div style="grid-row: 1/3;">1</div>
+            <div>2</div>
+            <div>3</div>
+        </div>
+        <br>
+        <h2>grid-area</h2>
+        <div class="contenedor col-gap row-gap gridarea" style="height: 600px;">
+            <div style="grid-area: 2/1/5/3;">1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+            <div>10</div>
+        </div>
+        <br>
+        <h2>grid-area derecha</h2>
+        <div class="contenedor col-gap row-gap gridarea" style="height: 600px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div style="grid-area: 2/3/4/4;">8</div>
+        </div>
+        <br>
+        <h2>justify-content-start</h2>
+        <div class="contenedor justify-start" style="grid-template-columns: 100px 100px; grid-template-rows: 1fr 1fr; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>justify-content-center</h2>
+        <div class="contenedor justify-center" style="grid-template-columns: 100px 100px; grid-template-rows: 1fr 1fr; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>justify-content-space-around</h2>
+        <div class="contenedor justify-space-around" style="grid-template-columns: 100px 100px; grid-template-rows: 1fr 1fr; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>justify-content-space-evenly</h2>
+        <div class="contenedor justify-space-evenly" style="grid-template-columns: 100px 100px; grid-template-rows: 1fr 1fr; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>justify-content-end</h2>
+        <div class="contenedor justify-end" style="grid-template-columns: 100px 100px; grid-template-rows: 1fr 1fr; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>justify-content-strech</h2>
+        <div class="contenedor justify-strech" style="grid-template-columns: auto auto; grid-template-rows: 1fr 1fr; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>justify-content-space-between</h2>
+        <div class="contenedor justify-space-between" style="grid-template-columns: 100px 100px; grid-template-rows: 1fr 1fr; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>align-content-start</h2>
+        <div class="contenedor align-start" style="grid-template-columns: 100px 100px; grid-template-rows: 50px 50px; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>align-content-center</h2>
+        <div class="contenedor align-center" style="grid-template-columns: 100px 100px; grid-template-rows: 50px 50px; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>align-content-space-around</h2>
+        <div class="contenedor align-space-around" style="grid-template-columns: 100px 100px; grid-template-rows: 50px 50px; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>align-content-space-evenly</h2>
+        <div class="contenedor align-space-evenly" style="grid-template-columns: 100px 100px; grid-template-rows: 50px 50px; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>align-content-end</h2>
+        <div class="contenedor align-end" style="grid-template-columns: 100px 100px; grid-template-rows: 50px 50px; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>align-content-strech</h2>
+        <div class="contenedor align-strech" style="grid-template-columns: 100px 100px; grid-template-rows: auto auto; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>align-content-space-between</h2>
+        <div class="contenedor align-space-between" style="grid-template-columns: 100px 100px; grid-template-rows: 50px 50px; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>justify-items-start</h2>
+        <div class="contenedor justify-items-start" style="grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>justify-items-center</h2>
+        <div class="contenedor justify-items-center" style="grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>justify-items-end</h2>
+        <div class="contenedor justify-items-end" style="grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>justify-items-stretch</h2>
+        <div class="contenedor justify-items-stretch" style="grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>align-items-start</h2>
+        <div class="contenedor align-items-start" style="grid-template-columns: auto auto; grid-template-rows: auto auto; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>align-items-center</h2>
+        <div class="contenedor align-items-center" style="grid-template-columns: auto auto; grid-template-rows: auto auto; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>align-items-end</h2>
+        <div class="contenedor align-items-end" style="grid-template-columns: auto auto; grid-template-rows: auto auto; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br>
+        <h2>align-items-stretch</h2>
+        <div class="contenedor align-items-stretch" style="grid-template-columns: auto auto; grid-template-rows: auto auto; gap: 5px;">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <br><br><br>
+        <h2>Cuadrado</h2>
+        <div class="cuadrados">
+            <div class="amarillo">
+                <div class="gris">
+                    <div class="verde">
+                        <div class="naranja"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br><br><br>
+        <h2>1</h2>
+        <div class="contenedor gridarea3 row-gap1 col-gap1" style="height: 500px; background-color: green; padding: 5px;">
+            <div >1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+            <div>10</div>
+            <div>11</div>
+            <div>12</div>
+            <div>13</div>
+            <div>14</div>
+            <div style="grid-column: 3/5;">15</div>
+        </div>
+    </body>
+</html>
