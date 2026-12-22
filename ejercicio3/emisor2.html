@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Emissor 2</title>
+</head>
+<body>
+
+    <form action="receptor.html" method="get" target="Frame1">
+        <fieldset>
+            <legend>Dades personals</legend>
+            <label for="nom">Nom:</label>
+            <input type="text" id="nom" name="nom" maxlength="30" required>
+
+            <br><br>
+
+            <label for="cognoms">Cognoms:</label>
+            <input type="text" id="cognoms" name="cognoms" maxlength="30" required>
+
+            <br><br>
+
+            <label for="data">Data de naixement</label>
+            <input type="date" id="data" name="data">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Observacions</legend>
+            <textarea id="observacions" name="observacions"
+                      maxlength="250" rows="5" cols="6"></textarea>
+        </fieldset>
+        <br>
+        <input type="reset" value="Esborrar">
+        <input type="submit" value="Enviar">
+
+    </form>
+    <iframe name="Frame1" src="receptor.html" frameborder="0" height="600px" width="500px"></iframe>
+    <br>
+    <br>
+<a href="emisor1.html"><button>Dale al botón para ir al anterior emisor</button></a> <br><br>
+<a href="emisor3.html"><button>Dale al botón para ir al siguente emisor</button></a>
+</body>
+</html>

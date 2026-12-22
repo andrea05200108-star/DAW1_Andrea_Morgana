@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Super ofertas en sofás</title>
+</head>
+<body>
+
+    <h1>Super ofertas en sofás</h1>
+
+    <form action="receptor.html" method="get" target="marc">
+        <fieldset>
+            <input type="radio" name="model" value="Everest" id="Everest">
+            <label for="everest">Everest</label>
+            <br>
+            <br>
+            <input type="radio" name="model" value="Kilimanjaro" id="kilimanjaro">
+            <label for="kilimanjaro">Kilimanjaro</label>
+            <br>
+            <br>
+            <input type="radio" name="model" value="Aneto" id="aneto">
+            <label for="aneto">Aneto</label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <input type="radio" name="mesura" value="2,40" id="m240">
+            <label for="m240">2,40</label>
+            <br>
+            <input type="radio" name="mesura" value="2,60" id="m260">
+            <label for="m260">2,60</label>
+            <br>
+            <input type="radio" name="mesura" value="2,80" id="m280">
+            <label for="m280">2,80</label>
+            <br>
+            <input type="radio" name="mesura" value="3,00" id="m300">
+            <label for="m300">3,00</label>
+        </fieldset>
+        <br>
+        <input type="reset" value="Esborrar">
+        <input type="submit" value="Enviar">
+
+        <fieldset>
+            <label for="color">Color:</label>
+            <input type="color" name="color" id="color" value="#000000">
+        </fieldset>
+
+        <fieldset>
+            <input type="checkbox" name="opcions" value="Antitaques" id="antitaques">
+            <label for="antitaques">Antitaques</label>
+            <br>
+            <input type="checkbox" name="opcions" value="A prova d'animals" id="animals">
+            <label for="animals">A prova d'animals</label>
+            <br>
+            <input type="checkbox" name="opcions" value="Electrificat" id="electrificat">
+            <label for="electrificat">Electrificat</label>
+            <br>
+            <input type="checkbox" name="opcions" value="Bagul" id="bagul">
+            <label for="bagul">Bagul</label>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Envio urgente">
+        <input type="reset" value="Reinicia">
+
+    </form>
+
+    <br>
+    
+    <iframe name="marc"
+            src="receptor.html"
+            width="75%"
+            height="500">
+    </iframe>
+<br><br>
+<a href="emisor2.html"><button>Dale al botón para ir al anterior emisor</button></a> <br><br>
+<a href="emisor1.html"><button>Dale al botón para ir al primer emisor</button></a>
+</body>
+</html>
