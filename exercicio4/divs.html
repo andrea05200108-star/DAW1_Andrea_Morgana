@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Pagina de divs</title>
+        <style>
+            /* clear: both; fuerza a que este elemento se posicione debajo de cualquier elemento flotante*/
+            * {
+                box-sizing: border-box;
+            }
+            div {
+                border: black solid 3px;
+                height: 50px;
+            }
+            #caja1 {
+                background-color: cyan;
+                height: 25vh;
+            }
+            #caja2 {
+                background-color: gray;
+                 width: 20%;
+                float: left;
+                height: 60vh;
+            }
+
+            #caja3 {
+                background-color: gray;
+                width: 20%;
+                float: right;
+                height: 60vh;
+            }
+
+            #caja4 {
+                background-color: white;
+                width: 60%;
+                float: left;
+                height: 60vh;
+                padding: 0;
+            }
+            #caja5 {
+                background-color: gray;
+                height: 15vh;
+                clear: both;
+            }
+            #Titulo1 {
+                font-style: normal;
+                font-family: sans-serif;
+                font-size: 6vh;
+                margin-top: 10vh;
+                display: flex;
+                justify-content: center;
+                text-shadow: 2px 1px 5px black;
+            }
+            #Titulo2 {
+                font-style: normal;
+                font-family: sans-serif;
+                font-size: 5vh;
+                margin-top: 5vh;
+                display: flex;
+                justify-content: center;
+            }
+            #img1 {
+                position: relative;
+                float: right;
+            }
+            #Name_ej {
+                font-style: normal;
+                font-family: sans-serif;
+                font-size: 180%;
+                margin-top: 3vh;
+                margin-left: 1vh;
+            }
+            iframe {
+                position: relative;
+                height: 100%;
+                width: 100%;
+                display: block;
+                border: none;
+            }
+            #Ejercicios {
+                font-style: normal;
+                font-family: sans-serif;
+                font-size: 140%;
+                margin-left: 2%;
+            }
+        </style>
+    </head>
+    <body>
+            <div id="caja1">
+                <span id="Titulo1">Portafolio: Andrea Morgana</span>
+                <img id="img1" src="logo-santa-maria-blanco.png" alt="No funciona" width="70vh" height="70h">
+            </div>
+                <div id="caja2">
+                    <br>
+                    <label for="Ejercicios" id="Name_ej">Elige el ejercicio:</label> <br><br>
+                    <select name="Ejercicios" id="Ejercicios" onchange="document.getElementById('iframe9').src = this.value">
+                        <option value="">Selecciona un ejercicio</option>
+                        <option value="../ex1/ex1_joanjo.html">Ejercicio 1</option>
+                        <option value="../ex2.html">Ejercicio 2</option>
+                        <option value="../ejercicio3/emisor1.html">Ejercicio 3</option>
+                        <option value="../Ejercicio5.html">Ejercicio 5</option>
+                        <option value="../practica6/inicio.html">Ejercicio 6</option>
+                        <option value="../ExamenT1_1_Andrea_Morgana/examen_Andrea_Morgana/index.html">Ejercicio 7</option>
+                    </select>
+                </div>
+            <div id="caja3">
+                <br>
+                <label for="Ejercicios" id="Name_ej">Elige la Practica:</label> <br><br>
+                    <select name="Ejercicios" id="Ejercicios" onchange="document.getElementById('iframe9').src = this.value">
+                        <option value="">Selecciona una Practica</option>
+                        <option value="../ex1/ex1_joanjo.html">Ejercicio 1</option>
+                    </select>
+            </div>
+            <div id="caja4"><iframe name="iframe2" id="iframe9" src="https://www.wikipedia.org/" frameborder="0"></iframe></div>
+            <div id="caja5"><span id="Titulo2">IES Santa Maria -DAW 1- 2026-2027</span></div>
+    </body>
+</html>
