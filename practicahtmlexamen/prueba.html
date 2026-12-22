@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>Hola que tal</title>
+        <meta charset="UTF-8">
+        <style>
+            table, td, th {
+                border: 2px black solid;
+                border-collapse: collapse;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <table style="width: 75%;">
+                <tr>
+                    <th colspan="4"><strong>Me cago en todo</strong></th>
+                </tr>
+                <tr>
+                    <td colspan="2">hola</td>
+                    <th>adios</th>
+                    <td>que</td>
+                </tr>
+                <tr>
+                    <td rowspan="2">que</td>
+                    <td>que</td>    
+                    <td>que</td>
+                    <td>que</td>
+                </tr>
+                <tr>
+                    <td>que</td>
+                    <td>que</td>
+                    <td>que</td>
+                </tr>
+                <tr>
+                    <td>que</td>
+                    <td>que</td>
+                    <td>que</td>
+                    <td>que</td>
+                </tr>
+                <tr>
+                    <td><ol><li>1</li><li>2</li>
+                    <li>3</li></ol></td>
+                    <td><ul><li>1</li><li>2</li><li>3</li></ul><ol reversed><li>1</li><li>2</li><li>3</li></ol></td>
+                    <td><dl><dt>hola que tal</dt><dd>soy andrea</dd></dl></td>
+                    <td></td>
+                </tr>
+                    <td><iframe id="iframe1" name="iframe1" src="https://wikipedia.org" frameborder="0" height="500px" width="100%"></iframe></td>
+                    <td><a href="../ex1/ex1_joanjo.html" target="iframe1">Este es un enlaçe</a></td>
+                    <td><a href="../ex1/ex1_joanjo.html" target="_blank">Abre el ejercicio</a></td>
+                <tr>
+                    <td>
+                        <table style="width: 100%; height: 300px;">
+                            <tr style="height: 20%;">
+                                <th bgcolor="#000000"></th>
+                                <th>2</th>
+                                <th bgcolor="#000000"></th>
+                            </tr>
+                            <tr style="height: 25%;">
+                                <td></td>
+                                <td bgcolor="#000000"></td>
+                                <td></td>
+                            </tr>
+                            <tr style="height: 25%;">
+                                <td bgcolor="#000000"></td>
+                                <td></td>
+                                <td bgcolor="#000000"></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <select name="10" id="10">Medida
+                            
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div>
+            <form action="../receptor.html" method="get" target="iframe1">
+                <fieldset>
+                    <legend>Hola que tal</legend>
+                    <label for="name">Nombre</label>
+                    <br>
+                    <input type="text" name="name" id="name">
+                    <br>
+                    <label for="numero">TEL</label>
+                    <br>
+                    <input type="tel" name="numero" id="numero" maxlength="15">
+                    <br>
+                    <br>
+                    <textarea name="textarea" id="textarea" maxlength="250" cols="20" rows="6"></textarea>
+                    <br>
+                    <br>
+                    <input type="radio" name="check" id="check">
+                    <label for="check">3 metros</label>
+                    <br>
+                    <input type="radio" name="check" id="check">
+                    <label for="check">2 metros</label>
+                    <br>
+                    <input type="radio" name="check" id="check">
+                    <label for="check">1 metros</label>
+                    <br>
+                    <br>
+                    <label for="Medidas">Medidas</label>
+                    <br>
+                    <select name="Medidas" id="Medidas" style="width: 50px;">
+                        <option value="1.00">1.00</option>
+                        <option value="2.00">2.00</option>
+                        <option value="3.00">3.00</option>
+                    </select>
+                    <br>
+                    <br>
+                    <input type="submit" value="submit">
+                    <input type="reset">
+                    <button type="submit" value="submit">Submit</button>
+                </fieldset>
+            </form>
+        </div>
+    </body>
+</html>
