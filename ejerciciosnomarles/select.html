@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Selectores 1</title>
+		<style>
+			/* Descendientes */
+			div span { border: solid black 1px ; }
+			
+			/* Hijos directos */
+			ul > li { color: green; }
+			
+			/* Hermano inmediato */
+			h1 + p { font-weight: bolder; }	
+			
+			/* Todos los hermanos */
+			/* OJO: sería todos los hermanos p de h2 y, 
+			a parte, cualquier span sin ser hermano*/
+			h2 ~ p, span { color: red; }	
+
+			/* Interacción con el ratón */
+			a:hover { color: green; }
+			#link1:hover { color: yellow; }
+			#link1:active { color: purple; }
+			.clase { color: grey; }
+			.clase:hover { color: yellow; }
+			
+			input:disabled { border-color: red; }
+			input:enabled { border-color: blue; }
+		
+		</style>
+	</head>
+	<body>
+		<h1><u>Selectores 1</u></h1>
+		<div>
+			<span>Descendiente span</span>
+			<p>Descendiente pero no es span</p>
+		</div>
+		
+		<ul>
+			<li>Hijos directos</li>
+			<li>Hijos directos</li>
+			<div><li>No hijo directo</li></div>
+		</ul>
+		
+		<h1>Hermanos</h1>
+		<p>Hermano inmediato</p>
+		<p>Hermano NO inmediato</p>
+		
+		<h2>Hermanos 2</h2>
+		<p>Todos los hermanos</p>
+		<p>Todos los hermanos</p>
+		<span>Todos los hermanos</span><br><br>
+		
+		<a href="www.wikipedia.org">Hover</a>
+		<a id="link1" href="www.wikipedia.org">Hover 2</a>
+		<a class="clase" href="www.wikipedia.org">Hover 3</a>
+		<br><br>
+		
+		<form>
+			<input type="text" disabled>
+		</form>
+	</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Posicionamiento 2</title>
+        <style>
+            body {
+                margin: 0px;
+                position: relative;
+                min-height: 100vh;
+                width: 100vw;
+                background-color: silver;
+            }
+
+            div {
+                position: relative;
+                background-color: silver;
+                width: 30%;
+                height: 100px;
+                border: 3px solid black;
+                font-size: 75px;
+                text-align: center;
+                margin: 5px;
+                padding: 5px;
+                box-sizing: border-box;
+            }
+            #padre {
+                position: absolute;
+                margin: auto;
+                background-color: orange;
+                border: 3px solid black;
+                width: 800px;
+                height: 500px;
+                top: 0px;
+                bottom: 0px;
+                left: 0px;
+                right: 0px;
+            }
+
+            #d1 {
+                font-style: italic;
+            }
+            
+            #d2{
+                font-weight: bold;
+            }
+
+            #d3 {
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="padre">
+            <div id="d1">1</div>
+            <div id="d2">2</div>
+            <div id="d3">3</div>
+        </div>
+    </body>
+</html>
