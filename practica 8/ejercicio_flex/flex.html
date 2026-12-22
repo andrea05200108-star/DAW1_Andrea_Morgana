@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Este es el ejercicio 8 de flex</title>
+        <link rel="stylesheet" href="flex.css">
+    </head>
+    <body>
+        <h3>flex-direction: row</h3>
+        <div class="contenedor gap row-direction">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+            <div style="background-color: violet;">4</div>
+        </div>
+        <div class="fila">
+            <div>
+                <h3>row</h3>
+                <div class="contenedor row gap">
+                    <div style="background-color: blue;">1</div>
+                    <div style="background-color: brown;">2</div>
+                    <div style="background-color: red;">3</div>
+                </div>
+            </div>
+            <div>
+                <h3>row-reverse</h3>
+                <div class="contenedor row-reverse gap">
+                    <div style="background-color: blue;">1</div>
+                    <div style="background-color: brown;">2</div>
+                    <div style="background-color: red;">3</div>
+                </div>
+            </div>
+        </div>
+        <div class="fila">
+            <div>
+                <h3>column</h3>
+                <div class="contenedor column gap" style="height: 300px;">
+                    <div style="background-color: blue;">1</div>
+                    <div style="background-color: brown;">2</div>
+                    <div style="background-color: red;">3</div>
+                </div>
+            </div>
+            <div>
+                <h3>column-reverse</h3>
+                <div class="contenedor column-reverse gap" style="height: 300px;">
+                    <div style="background-color: blue;">1</div>
+                    <div style="background-color: brown;">2</div>
+                    <div style="background-color: red;">3</div>
+                </div>
+            </div>
+        </div>
+        <div class="fila">
+            <div>
+                <h3>flex-start</h3>
+                <div class="contenedor flex-start">
+                    <div style="background-color: blue;">1</div>
+                    <div style="background-color: brown;">2</div>
+                    <div style="background-color: red;">3</div>
+                </div>
+            </div>
+            <div>
+                <h3>flex-end</h3>
+                <div class="contenedor flex-end">
+                    <div style="background-color: blue;">1</div>
+                    <div style="background-color: brown;">2</div>
+                    <div style="background-color: red;">3</div>
+                </div>
+            </div>  
+        </div>
+        <div class="fila">
+            <div>
+                <h3>center</h3>
+                <div class="contenedor center">
+                    <div style="background-color: blue;">1</div>
+                    <div style="background-color: brown;">2</div>
+                    <div style="background-color: red;">3</div>
+                </div>
+            </div>
+            <div>
+                <h3>space-between</h3>
+                <div class="contenedor space-between">
+                    <div style="background-color: blue;">1</div>
+                    <div style="background-color: brown;">2</div>
+                    <div style="background-color: red;">3</div>
+                </div>
+            </div>
+        </div>
+        <div class="fila">
+            <div>
+                <h3>space-around</h3>
+                <div class="contenedor space-around">
+                    <div style="background-color: blue;">1</div>
+                    <div style="background-color: brown;">2</div>
+                    <div style="background-color: red;">3</div>
+                </div>
+            </div>
+            <div>
+                <h3>space-evenly</h3>
+                <div class="contenedor space-evenly">
+                    <div style="background-color: blue;">1</div>
+                    <div style="background-color: brown;">2</div>
+                    <div style="background-color: red;">3</div>
+                </div>
+            </div>
+        </div>
+        
+        <h2>align-items</h2>
+        <h3>flex-start</h3>
+        <div class="contenedor align gap align-flex-start">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+        </div>
+        <h3>flex-end</h3>
+        <div class="contenedor align gap align-flex-end">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+        </div>
+        <h3>baseline</h3>
+        <div class="contenedor align gap align-baseline">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+        </div>
+        <h3>center</h3>
+        <div class="contenedor align gap align-center">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+        </div>
+        <h3>stretch</h3>
+        <div class="contenedor align gap align-stretch">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+        </div>
+        <h2>align-content</h2>
+        <h3>flex-start</h3>
+        <div class="contenedor align gap align-content-flex-start">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+        </div>
+        <h3>flex-end</h3>
+        <div class="contenedor align gap align-content-flex-end">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+        </div>
+        <h3>space-between</h3>
+        <div class="contenedor align gap align-content-space-between">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+        </div>
+        <h3>center</h3>
+        <div class="contenedor align gap align-content-center">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+        </div>
+        <h3>stretch</h3>
+        <div class="contenedor align gap align-content-stretch">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+        </div>
+        <h3>space-around</h3>
+        <div class="contenedor align gap align-content-space-around">
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+            <div style="background-color: blue;">1</div>
+            <div style="background-color: brown;">2</div>
+            <div style="background-color: red;">3</div>
+        </div>
+    </body>
+</html>

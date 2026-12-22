@@ -1,0 +1,45 @@
+.container {
+    display: flex;
+    gap: 5px 10px;
+    margin-bottom: 25px;
+    border: black solid 2px;
+}
+
+.comun {
+    background: black;
+    color: white;
+}
+
+#div1 {
+    justify-content: flex-start;
+    /* Por defecto*/
+}
+
+#div2 {
+    justify-content: flex-end;
+    align-items: stretch;
+    height: 100px;
+}
+
+#div3 {
+    width: 600px;
+    height: 200px;
+    align-items: stretch;
+    padding: 5px;
+}
+
+/* Todo junto */
+#caja1 {
+    flex: 6 0 100px;
+}
+
+#caja2 {
+    flex: 1 1 100px;
+}
+
+/* Por separado*/
+#caja3 {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 100px;
+}

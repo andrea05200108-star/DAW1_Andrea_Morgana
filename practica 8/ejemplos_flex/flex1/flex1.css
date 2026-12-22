@@ -1,0 +1,51 @@
+div {
+    font-weight: bold;
+    font-size: 24px;
+    text-align: center;
+    height: 100px;
+    margin-bottom: 5px;
+}
+
+.cajas {
+    border: 5px solid;
+}
+
+#caja0 {
+    width: 90%;
+    height: 95%;
+    margin: auto;
+    padding: 10px;
+    /* Flexbox  en el padre/contenedor */
+    display: flex;
+    flex-wrap: wrap;
+    /*Si no hay sitio los bloques bajan una línea*/
+    flex-direction: column-reverse;
+    gap: 10px;
+    /* Distancia entre hijos */
+}
+
+/* Flexbox en el hijo
+    flex:
+    1 --> flex-grow --> crece hasta ocupar todo el espacio disponible
+    1 --> flex-shrink --> puede encoger
+    100% --> flex-basis --> 100% del contenedor por defecto
+    */
+#caja1 {
+    border-color: black;
+    flex: 1 1 100%;
+}
+
+#caja2 {
+    border-color: red;
+    flex: 1 1 30%;
+}
+
+#caja3 {
+    border-color: yellow;
+    flex: 1 1 60%;
+}
+
+#caja4 {
+    border-color: blue;
+    flex: 1 1 100%;
+}

@@ -1,0 +1,37 @@
+.container {
+    display: flex;
+    gap: 5px 10px;
+    height: 30%;
+    margin-bottom: 25px;
+}
+
+.comun {
+    background: black;
+    color: white;
+}
+
+#div1 {
+    flex-direction: row;
+    /* Por defecto */
+    flex-wrap: nowrap;
+    /* Por defecto los hijos no bajan */
+}
+
+#div2 {
+    flex-direction: row-reverse;
+    /*Alineación derecha */
+    flex-wrap: wrap;
+    /* Bajan pero al revés */
+}
+
+#div3 {
+    flex-direction: column;
+    /* En columna desde abajo*/
+    flex-wrap: wrap;
+}
+
+#div4 {
+    flex-direction: column-reverse;
+    /* En columna desde arriba */
+    flex-wrap: wrap;
+}
